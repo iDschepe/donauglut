@@ -1,0 +1,47 @@
+{
+  "manifestVersion": 2,
+  "id": "donauglut",
+  "name": "Donauglut",
+  "version": "1.0.0",
+  "description": "Nachtblau und glühendes Orange, hell und dunkel, für App und Terminal. Night blue and ember orange, light and dark, for app and terminal.",
+  "author": {
+    "name": "it-günter.de",
+    "url": "https://it-guenter.de"
+  },
+  "license": "MIT",
+  "icon": "images/icon.png",
+  "cover": {
+    "path": "images/cover.png",
+    "alt": "Donauglut in Dunkel und Hell"
+  },
+  "engines": {
+    "orca": ">=1.4.246"
+  },
+  "execution": "data",
+  "contributes": {
+    "themes": [
+      {
+        "id": "donauglut-dunkel",
+        "title": "Donauglut Dunkel",
+        "path": "themes/dark.json"
+      },
+      {
+        "id": "donauglut-hell",
+        "title": "Donauglut Hell",
+        "path": "themes/light.json"
+      }
+    ],
+    "terminalThemes": [
+      {
+        "id": "donauglut-dunkel",
+        "title": "Donauglut Dunkel",
+        "path": "terminal/dark.json"
+      },
+      {
+        "id": "donauglut-hell",
+        "title": "Donauglut Hell",
+        "path": "terminal/light.json"
+      }
+    ]
+  }
+}
